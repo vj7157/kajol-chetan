@@ -2,76 +2,202 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kajol & Chetan | Engagement Invitation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kajol ♥ Chetan Engagement</title>
 <style>
-*{box-sizing:border-box} :root{--gold:#e7c477;--cream:#fff5df}
-html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif}
-body{color:var(--cream);background:radial-gradient(circle at top,#7c2943 0,#4b1022 48%,#260813 100%);text-align:center;overflow-x:hidden}
-.panel{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:24px 16px;position:relative;z-index:1}
+*{box-sizing:border-box}
+body{
+ margin:0;background:#3b0615;color:#f5dfa0;
+ font-family:Georgia,serif;text-align:center;
+ background-image:repeating-linear-gradient(45deg,transparent 0 35px,#ffffff08 36px,transparent 38px 70px);
+}
+.page{
+ min-height:100vh;max-width:520px;margin:auto;padding:35px 25px;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;
+}
 .hidden{display:none!important}
-.frame{width:min(100%,560px);padding:12px;border:2px solid var(--gold);outline:1px solid rgba(231,196,119,.5);outline-offset:5px;box-shadow:0 0 30px #17050b;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(0,0,0,.18))}
-.inner{border:1px solid rgba(231,196,119,.7);padding:32px 20px 28px;min-height:460px;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.ornament{color:var(--gold);font-size:27px;letter-spacing:8px;margin:8px 0}.kicker{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:12px}
-h1{font-size:clamp(34px,9vw,54px);line-height:1.12;color:var(--gold);font-weight:normal;margin:18px 0;text-shadow:0 2px 12px #16050a}
-h2{font-size:clamp(25px,7vw,36px);font-weight:normal;color:var(--gold);margin:14px 0}p{line-height:1.7;margin:10px 0}
-.goldline{width:72%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto}
-button{border:1px solid var(--gold);background:linear-gradient(135deg,#f3d994,#c99b49);color:#42101e;padding:13px 25px;font-family:Georgia,serif;font-size:14px;letter-spacing:1.5px;border-radius:2px;margin-top:18px;cursor:pointer;box-shadow:0 5px 16px #1b0610}
-.small{font-size:13px;color:#f5dfb2}#scratchCanvas{width:100%;height:220px;display:block;touch-action:none;border:1px solid rgba(231,196,119,.6);margin-top:18px}
-#revealBtn{display:none}.date{font-size:20px;color:var(--gold);margin:10px 0}.details{font-size:16px}
-.musicBtn{position:fixed;right:14px;bottom:14px;z-index:10;margin:0;padding:10px 14px;font-size:12px}
-a.map{display:inline-block;color:#42101e;background:var(--gold);padding:12px 20px;text-decoration:none;margin-top:16px}
-.petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.petal{position:absolute;top:-30px;color:#f1c4c7;opacity:.7;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-@media(max-width:380px){.inner{padding:25px 14px;min-height:430px}.details{font-size:14px}}
+.frame{border:2px solid #d7b66b;padding:25px 18px;width:100%;background:#49091b}
+h1{font-size:clamp(38px,9vw,52px);font-weight:normal;font-style:italic;color:#f6df9d}
+h2{font-weight:normal;color:#f6df9d}
+.small{letter-spacing:4px;font-size:13px}
+.line{height:1px;width:170px;background:#d7b66b;margin:20px auto}
+.btn{
+ padding:13px 24px;background:linear-gradient(135deg,#f8e8ba,#c69d51);
+ color:#42101b;border:1px solid #fff0c0;font-family:Georgia,serif;
+ letter-spacing:2px;margin:15px;cursor:pointer
+}
+.scratchbox{
+ height:350px;width:100%;max-width:370px;position:relative;
+ margin:20px auto;border:3px solid #d7b66b;
+ border-radius:170px 170px 15px 15px;overflow:hidden;
+ background:linear-gradient(135deg,#f8e8ba,#c69d51,#f8e8ba);
+}
+.under{
+ position:absolute;inset:0;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;color:#54202a;padding:20px
+}
+.under h2{color:#54202a}
+#scratch{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.invite{border:1px solid #d7b66b;padding:25px 17px;background:#4a091b}
+p{line-height:1.8}
+.date{font-size:22px;color:#f6df9d}
+.detail{padding:18px 0;margin:20px 0;border-top:1px solid #d7b66b;border-bottom:1px solid #d7b66b;line-height:1.9}
+.detail strong{display:block;letter-spacing:3px;margin-bottom:10px}
+a{color:#f6df9d}
+.music{background:transparent;color:#f6df9d;border:1px solid #d7b66b;padding:12px 20px}
 </style>
 </head>
 <body>
-<div class="petals" id="petals"></div>
-<section id="cover" class="panel"><div class="frame"><div class="inner">
-<div class="ornament">✦ ❦ ✦</div><div class="kicker">You are cordially invited</div>
-<h1>Kajol <span style="font-size:.65em">♥</span> Chetan</h1><div class="goldline"></div>
-<p class="small">A beautiful new chapter begins...</p><p>With the blessings of our families,<br>we invite you to celebrate our love.</p>
-<button id="openBtn">OPEN INVITATION</button><div class="ornament">❦</div>
-</div></div></section>
-<section id="scratchPage" class="panel hidden"><div class="frame"><div class="inner">
-<div class="kicker">A little surprise for you</div><h2>Scratch to Reveal</h2>
-<p class="small">Rub the golden panel below to reveal your invitation.</p>
-<canvas id="scratchCanvas"></canvas><button id="revealBtn">REVEAL INVITATION</button>
-</div></div></section>
-<section id="invitation" class="panel hidden"><div class="frame"><div class="inner">
-<div class="ornament">✦ ❦ ✦</div><div class="kicker">A celebration of love</div>
-<h1>Kajol <span style="font-size:.65em">♥</span> Chetan</h1><h2>Engagement Ceremony</h2><div class="goldline"></div>
-<p>Two hearts, two families, and one beautiful journey begins! ❤️</p>
-<p>With love in our hearts and happiness all around, we invite you to be a part of our special celebration. Your presence, blessings, and good wishes will make this beautiful day even more memorable.</p>
-<p>Let's celebrate love, togetherness, and the beginning of a lifetime of happiness!</p>
-<div class="ornament">❦</div><div class="date">Saturday, 19 December 2026</div>
-<p class="details"><strong style="color:var(--gold)">11:30 AM</strong></p><div class="goldline"></div>
-<p class="kicker">Venue</p>
-<p class="details">4th Floor, Triveni Grande Bldg,<br>Don Bosco School Rd., near DB Chowk West,<br>Chanakya Nagar, Khadakpada,<br>Kalyan, Maharashtra 421301.</p>
-<a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=4th+Floor%2C+Triveni+Grande+Bldg%2C+Don+Bosco+School+Rd%2C+Khadakpada%2C+Kalyan%2C+Maharashtra+421301">GET DIRECTIONS</a>
-<div class="goldline"></div><p class="small">Your presence will make our day more special.</p>
-<div class="ornament">✦ ❦ ✦</div><div class="kicker">With love, Kajol & Chetan</div>
-</div></div></section>
-<audio id="song" src="piya-o-re-piya.mp3" preload="auto" loop></audio>
-<button id="musicBtn" class="musicBtn hidden" type="button">♫ PLAY MUSIC</button>
+
+<audio id="song" src="piya-o-re-piya.mp3" loop preload="auto"></audio>
+
+<section class="page" id="scratchPage">
+ <div class="small">A SPECIAL INVITATION</div>
+ <h1>Kajol ♥ Chetan</h1>
+ <div class="line"></div>
+
+ <div class="scratchbox">
+  <div class="under">
+   <h2>Kajol ♥ Chetan</h2>
+   <p>You are warmly invited to our<br>Engagement Ceremony!</p>
+   <div class="date">19 December 2026</div>
+  </div>
+  <canvas id="scratch"></canvas>
+ </div>
+
+ <div class="small">SCRATCH TO REVEAL</div>
+ <button class="btn" id="reveal">REVEAL INVITATION</button>
+</section>
+
+<section class="page hidden" id="invitation">
+ <div class="frame">
+  <div class="small">WITH LOVE & BLESSINGS</div>
+  <div class="line"></div>
+  <h1>Kajol ♥ Chetan</h1>
+  <div class="small">ENGAGEMENT CEREMONY</div>
+
+  <p>Two hearts, two families, and one beautiful journey begins! ❤️</p>
+
+  <p>With love in our hearts and happiness all around, we invite you to be a part of our special celebration. Your presence, blessings, and good wishes will make this beautiful day even more memorable.</p>
+
+  <p>Let's celebrate love, togetherness, and the beginning of a lifetime of happiness!</p>
+
+  <div class="line"></div>
+  <div class="date">SATURDAY</div>
+  <h2>19 DECEMBER 2026</h2>
+  <div class="date">11:30 AM</div>
+
+  <div class="detail">
+   <strong>VENUE</strong>
+   4th Floor, Triveni Grande Bldg,<br>
+   Don Bosco School Rd., near DB Chowk West,<br>
+   Chanakya Nagar, Khadakpada,<br>
+   Kalyan, Maharashtra 421301
+  </div>
+
+  <a target="_blank" href="https://www.google.com/maps/search/?api=1&query=4th+Floor%2C+Triveni+Grande+Bldg%2C+Don+Bosco+School+Rd%2C+Khadakpada%2C+Kalyan%2C+Maharashtra+421301">📍 GOOGLE MAPS DIRECTIONS</a>
+
+  <div class="line"></div>
+  <h2>Thank You ❤️</h2>
+  <p>Your presence and blessings will make our day special.</p>
+  <div class="small">KAJOL ♥ CHETAN</div>
+ </div>
+
+ <button class="music" id="musicBtn">▶ PLAY MUSIC</button>
+</section>
+
 <script>
-const $=id=>document.getElementById(id),cover=$('cover'),scratchPage=$('scratchPage'),invitation=$('invitation');
-function show(page){[cover,scratchPage,invitation].forEach(p=>p.classList.add('hidden'));page.classList.remove('hidden')}
-const song=$('song');
-async function playSong(){try{await song.play();$('musicBtn').textContent='♫ PAUSE MUSIC'}catch(e){$('musicBtn').textContent='♫ PLAY MUSIC'}}
-$('musicBtn').addEventListener('click',async()=>{if(song.paused)await playSong();else{song.pause();$('musicBtn').textContent='♫ PLAY MUSIC'}});
-$('openBtn').addEventListener('click',()=>{show(scratchPage);setupScratch();playSong()});
-$('revealBtn').addEventListener('click',()=>{show(invitation);$('musicBtn').classList.remove('hidden');playSong()});
-let canvas=$('scratchCanvas'),ctx=canvas.getContext('2d'),drawing=false,revealed=false;
-function setupScratch(){const r=canvas.getBoundingClientRect(),d=Math.max(1,devicePixelRatio||1);canvas.width=Math.round(r.width*d);canvas.height=Math.round(r.height*d);ctx.setTransform(d,0,0,d,0,0);
-let g=ctx.createLinearGradient(0,0,r.width,r.height);g.addColorStop(0,'#f6dfa0');g.addColorStop(.5,'#c99b49');g.addColorStop(1,'#f1d28a');ctx.globalCompositeOperation='source-over';ctx.fillStyle=g;ctx.fillRect(0,0,r.width,r.height);
-ctx.fillStyle='#4b1022';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='bold 20px Georgia';ctx.fillText('✦  SCRATCH HERE  ✦',r.width/2,r.height/2-10);ctx.font='14px Georgia';ctx.fillText('Use your finger to uncover',r.width/2,r.height/2+22);ctx.globalCompositeOperation='destination-out';revealed=false;$('revealBtn').style.display='none'}
-function scratch(e){if(!drawing)return;const r=canvas.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;ctx.beginPath();ctx.arc(x,y,24,0,Math.PI*2);ctx.fill();
-const px=ctx.getImageData(0,0,canvas.width,canvas.height).data;let clear=0;for(let i=3;i<px.length;i+=4)if(px[i]===0)clear++;if(!revealed&&clear/(px.length/4)>.38){revealed=true;$('revealBtn').style.display='inline-block'}}
-canvas.addEventListener('pointerdown',e=>{drawing=true;canvas.setPointerCapture(e.pointerId);scratch(e);playSong()});canvas.addEventListener('pointermove',scratch);canvas.addEventListener('pointerup',()=>drawing=false);canvas.addEventListener('pointercancel',()=>drawing=false);
-window.addEventListener('resize',()=>{if(!scratchPage.classList.contains('hidden'))setupScratch()});
-for(let i=0;i<18;i++){let p=document.createElement('span');p.className='petal';p.textContent='✿';p.style.left=Math.random()*100+'%';p.style.animationDuration=8+Math.random()*10+'s';p.style.animationDelay=-Math.random()*15+'s';p.style.fontSize=12+Math.random()*12+'px';$('petals').appendChild(p)}
+const canvas=document.getElementById("scratch");
+const ctx=canvas.getContext("2d",{willReadFrequently:true});
+const scratchPage=document.getElementById("scratchPage");
+const invitation=document.getElementById("invitation");
+const song=document.getElementById("song");
+const reveal=document.getElementById("reveal");
+const musicBtn=document.getElementById("musicBtn");
+let drawing=false,opened=false;
+
+function setup(){
+ const r=canvas.getBoundingClientRect();
+ if(!r.width||!r.height)return;
+ const dpr=window.devicePixelRatio||1;
+ canvas.width=r.width*dpr;
+ canvas.height=r.height*dpr;
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+ const g=ctx.createLinearGradient(0,0,r.width,r.height);
+ g.addColorStop(0,"#f8e8ba");
+ g.addColorStop(.5,"#c69d51");
+ g.addColorStop(1,"#f8e8ba");
+ ctx.globalCompositeOperation="source-over";
+ ctx.fillStyle=g;
+ ctx.fillRect(0,0,r.width,r.height);
+ ctx.fillStyle="#70432d";
+ ctx.textAlign="center";
+ ctx.font="bold 22px Georgia";
+ ctx.fillText("SCRATCH TO REVEAL",r.width/2,r.height/2);
+}
+function point(e){
+ const r=canvas.getBoundingClientRect();
+ return {x:e.clientX-r.left,y:e.clientY-r.top};
+}
+function erase(e){
+ if(!drawing||opened)return;
+ const p=point(e);
+ ctx.globalCompositeOperation="destination-out";
+ ctx.beginPath();
+ ctx.arc(p.x,p.y,25,0,Math.PI*2);
+ ctx.fill();
+}
+function checkReveal(){
+ const data=ctx.getImageData(0,0,canvas.width,canvas.height).data;
+ let clear=0,total=0;
+ for(let i=3;i<data.length;i+=32){
+  total++;
+  if(data[i]<80)clear++;
+ }
+ if(clear/total>.40)openInvitation();
+}
+canvas.addEventListener("pointerdown",e=>{
+ if(opened)return;
+ drawing=true;
+ canvas.setPointerCapture(e.pointerId);
+ erase(e);
+});
+canvas.addEventListener("pointermove",e=>{
+ if(!drawing)return;
+ erase(e);
+});
+canvas.addEventListener("pointerup",()=>{
+ drawing=false;
+ if(!opened)checkReveal();
+});
+canvas.addEventListener("pointercancel",()=>drawing=false);
+
+function playMusic(){
+ song.play().then(()=>{
+  musicBtn.textContent="❚❚ PAUSE MUSIC";
+ }).catch(()=>{
+  musicBtn.textContent="▶ PLAY MUSIC";
+ });
+}
+function openInvitation(){
+ if(opened)return;
+ opened=true;
+ scratchPage.classList.add("hidden");
+ invitation.classList.remove("hidden");
+ playMusic();
+}
+reveal.addEventListener("click",openInvitation);
+musicBtn.addEventListener("click",()=>{
+ if(song.paused)playMusic();
+ else{
+  song.pause();
+  musicBtn.textContent="▶ PLAY MUSIC";
+ }
+});
+window.addEventListener("load",setup);
+window.addEventListener("resize",()=>{
+ if(!opened)setup();
+});
 </script>
 </body>
 </html>
