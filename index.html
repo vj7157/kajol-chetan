@@ -160,6 +160,7 @@ p{font-size:clamp(18px,3.5vw,29px);line-height:1.95;margin:0 auto 30px;max-width
   const area=document.getElementById('scratchArea');
   const ctx=canvas.getContext('2d');
   let drawing=false,revealed=false,played=false;
+  const song=document.getElementById('song');
   function sizeCanvas(){
     const r=area.getBoundingClientRect(),dpr=window.devicePixelRatio||1;
     canvas.width=Math.round(r.width*dpr);canvas.height=Math.round(r.height*dpr);
@@ -189,17 +190,19 @@ p{font-size:clamp(18px,3.5vw,29px);line-height:1.95;margin:0 auto 30px;max-width
     for(let i=3;i<data.length;i+=32){total++;if(data[i]<80)clear++;}
     if(total&&clear/total>.42)reveal();
   }
-  canvas.addEventListener('pointerdown',e=>{drawing=true;canvas.setPointerCapture(e.pointerId);scratch(e);});
+  canvas.addEventListener('pointerdown',e=>{startSong();drawing=true;canvas.setPointerCapture(e.pointerId);scratch(e);});
   canvas.addEventListener('pointermove',scratch);
   canvas.addEventListener('pointerup',()=>{drawing=false;checkProgress();});
   canvas.addEventListener('pointercancel',()=>drawing=false);
 
   function startSong(){
-    if(played)return;played=true;
-    const song=document.getElementById('song');
-    song.volume=.75;
+    if(played || !song) return;
+    song.volume=0.75;
+    song.loop=true;
     const attempt=song.play();
-    if(attempt&&typeof attempt.catch==='function')attempt.catch(()=>{});
+    if(attempt && typeof attempt.then==='function'){
+      attempt.then(()=>{played=true;}).catch(()=>{played=false;});
+    } else { played=true; }
   }
   function reveal(){
     if(revealed)return;revealed=true;
@@ -208,7 +211,7 @@ p{font-size:clamp(18px,3.5vw,29px);line-height:1.95;margin:0 auto 30px;max-width
     startSong();updateCountdown();
     window.scrollTo(0,0);
   }
-  document.getElementById('revealBtn').addEventListener('click',reveal);
+  document.getElementById('revealBtn').addEventListener('click',()=>{startSong();reveal();});
 
   const target=new Date('2026-12-19T10:30:00+05:30').getTime();
   function updateCountdown(){
