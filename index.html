@@ -2,202 +2,228 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kajol ♥ Chetan Engagement</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#3b0616">
+<title>Kajol ♥ Chetan | Engagement Invitation</title>
 <style>
+:root{--wine:#3b0616;--gold:#bd9145;--gold2:#e1c17b;--cream:#fff7e8;--cream2:#f8e9c8;--ink:#682034}
 *{box-sizing:border-box}
-body{
- margin:0;background:#3b0615;color:#f5dfa0;
- font-family:Georgia,serif;text-align:center;
- background-image:repeating-linear-gradient(45deg,transparent 0 35px,#ffffff08 36px,transparent 38px 70px);
-}
-.page{
- min-height:100vh;max-width:520px;margin:auto;padding:35px 25px;
- display:flex;flex-direction:column;align-items:center;justify-content:center;
-}
-.hidden{display:none!important}
-.frame{border:2px solid #d7b66b;padding:25px 18px;width:100%;background:#49091b}
-h1{font-size:clamp(38px,9vw,52px);font-weight:normal;font-style:italic;color:#f6df9d}
-h2{font-weight:normal;color:#f6df9d}
-.small{letter-spacing:4px;font-size:13px}
-.line{height:1px;width:170px;background:#d7b66b;margin:20px auto}
-.btn{
- padding:13px 24px;background:linear-gradient(135deg,#f8e8ba,#c69d51);
- color:#42101b;border:1px solid #fff0c0;font-family:Georgia,serif;
- letter-spacing:2px;margin:15px;cursor:pointer
-}
-.scratchbox{
- height:350px;width:100%;max-width:370px;position:relative;
- margin:20px auto;border:3px solid #d7b66b;
- border-radius:170px 170px 15px 15px;overflow:hidden;
- background:linear-gradient(135deg,#f8e8ba,#c69d51,#f8e8ba);
-}
-.under{
- position:absolute;inset:0;display:flex;flex-direction:column;
- justify-content:center;align-items:center;color:#54202a;padding:20px
-}
-.under h2{color:#54202a}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:var(--wine);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.24;background-image:repeating-linear-gradient(45deg,transparent 0 72px,rgba(218,177,100,.28) 73px,transparent 75px),repeating-linear-gradient(-45deg,transparent 0 72px,rgba(218,177,100,.20) 73px,transparent 75px)}
+#petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.petal{position:absolute;top:-35px;width:15px;height:24px;border-radius:100% 0 100% 0;background:#e9b3b7;opacity:.72;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(80px,110vh,0) rotate(520deg)}}
+.wrap{position:relative;z-index:1;max-width:900px;margin:auto;padding:18px 16px 34px}
+.frame{border:1px solid var(--gold);padding:10px;margin:0 0 18px;position:relative}
+.frame:before{content:"";position:absolute;inset:8px;border:1px solid rgba(225,193,123,.75);pointer-events:none}
+.paper{position:relative;background:linear-gradient(145deg,var(--cream),var(--cream2));border:1px solid var(--gold);border-radius:7px;text-align:center;padding:48px 28px;box-shadow:inset 0 0 0 1px rgba(189,145,69,.25)}
+.ornament{color:var(--gold);font-size:27px;letter-spacing:14px;margin:0 0 30px}
+.eyebrow{color:#a16f2b;letter-spacing:4px;text-transform:uppercase;font-size:clamp(15px,3.4vw,25px);margin:0 0 28px}
+h1{font-size:clamp(34px,6vw,54px);font-weight:normal;color:#84283d;margin:0 0 38px}
+h2{font-size:clamp(32px,5.5vw,48px);font-weight:normal;color:#84283d;margin:24px 0}
+p{font-size:clamp(18px,3.5vw,29px);line-height:1.95;margin:0 auto 30px;max-width:760px}
+.rule{height:1px;max-width:300px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);margin:34px auto}
+.event-title{font-size:clamp(32px,5.5vw,46px);font-weight:normal;margin:22px 0;color:#84283d}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:0 22px 22px}
+.detail{background:#fff9ef;border:1px solid var(--gold2);min-height:180px;padding:28px 18px;text-align:center}
+.detail .eyebrow{margin-bottom:28px;letter-spacing:2px}
+.detail p{font-size:clamp(19px,3.4vw,27px);line-height:1.7;margin:0}
+.venue .eyebrow{margin-bottom:22px}
+.venue h2{margin:20px 0 34px}
+.venue p{line-height:1.85}
+.map-btn{display:inline-block;text-decoration:none;color:#4d1a24;letter-spacing:3px;background:linear-gradient(#f7e4aa,#cba65d);border:1px solid #e7cf91;padding:20px 34px;margin:12px 0 8px;font-family:Georgia,serif;font-size:17px}
+.countdown .eyebrow{margin-bottom:18px}
+.countdown h2{font-size:clamp(30px,5vw,44px);margin:20px 0 34px}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 auto;max-width:720px}
+.timebox{background:#fff9ef;border:1px solid var(--gold2);padding:20px 8px}
+.timebox strong{display:block;color:#8b3c47;font:bold clamp(28px,5vw,42px) Arial,sans-serif;margin-bottom:12px}
+.timebox span{letter-spacing:2px;font:16px Arial,sans-serif;color:#682034}
+.love h2{margin-top:20px}
+.love .closing{font-size:clamp(16px,2.7vw,22px);letter-spacing:3px;color:#a16f2b;text-transform:uppercase;margin-bottom:0}
+#intro{position:fixed;inset:0;z-index:20;background:radial-gradient(circle at top,#64152a,var(--wine) 65%);display:flex;align-items:center;justify-content:center;padding:22px}
+.scratch-card{width:min(520px,100%);text-align:center;position:relative;background:linear-gradient(145deg,var(--cream),var(--cream2));border:2px solid var(--gold);border-radius:12px;padding:42px 22px 34px;box-shadow:0 18px 60px #16020a}
+.scratch-card .eyebrow{margin-bottom:20px}
+.scratch-card h1{margin:0 0 15px;font-size:clamp(34px,8vw,48px)}
+.scratch-card p{font-size:18px;line-height:1.6;margin-bottom:22px}
+.scratch-area{height:150px;position:relative;max-width:360px;margin:0 auto 18px;border:1px solid #c49a50;border-radius:8px;overflow:hidden;background:#f1dfb6}
+.scratch-area .under{position:absolute;inset:0;display:grid;place-items:center;color:#7d263c;font-size:27px}
 #scratch{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
-.invite{border:1px solid #d7b66b;padding:25px 17px;background:#4a091b}
-p{line-height:1.8}
-.date{font-size:22px;color:#f6df9d}
-.detail{padding:18px 0;margin:20px 0;border-top:1px solid #d7b66b;border-bottom:1px solid #d7b66b;line-height:1.9}
-.detail strong{display:block;letter-spacing:3px;margin-bottom:10px}
-a{color:#f6df9d}
-.music{background:transparent;color:#f6df9d;border:1px solid #d7b66b;padding:12px 20px}
+.open-btn{background:linear-gradient(#e5c77e,#bd9145);border:1px solid #a77b34;color:#43101e;padding:14px 26px;font:16px Georgia,serif;letter-spacing:2px;cursor:pointer}
+#invitation{display:none}
+@media(max-width:560px){.wrap{padding:10px 8px 26px}.paper{padding:38px 18px}.details{gap:12px;margin:0 10px 18px}.detail{padding:24px 10px;min-height:160px}.detail .eyebrow{font-size:15px;letter-spacing:1px}.timer{gap:8px}.timebox{padding:16px 4px}.timebox span{font-size:12px;letter-spacing:1px}.timebox strong{font-size:30px}.ornament{letter-spacing:9px}.paper p{line-height:1.8}}
+@media(max-width:360px){.timer{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
+<div id="petals" aria-hidden="true"></div>
 
-<audio id="song" src="piya-o-re-piya.mp3" loop preload="auto"></audio>
-
-<section class="page" id="scratchPage">
- <div class="small">A SPECIAL INVITATION</div>
- <h1>Kajol ♥ Chetan</h1>
- <div class="line"></div>
-
- <div class="scratchbox">
-  <div class="under">
-   <h2>Kajol ♥ Chetan</h2>
-   <p>You are warmly invited to our<br>Engagement Ceremony!</p>
-   <div class="date">19 December 2026</div>
+<section id="intro">
+  <div class="scratch-card">
+    <div class="ornament">✧ ❖ ✧</div>
+    <div class="eyebrow">A Special Invitation</div>
+    <h1>Kajol ♥ Chetan</h1>
+    <p>Scratch to reveal your invitation</p>
+    <div class="scratch-area" id="scratchArea">
+      <div class="under">♥ Reveal the Celebration ♥</div>
+      <canvas id="scratch"></canvas>
+    </div>
+    <button class="open-btn" id="revealBtn" type="button">REVEAL INVITATION</button>
   </div>
-  <canvas id="scratch"></canvas>
- </div>
-
- <div class="small">SCRATCH TO REVEAL</div>
- <button class="btn" id="reveal">REVEAL INVITATION</button>
 </section>
 
-<section class="page hidden" id="invitation">
- <div class="frame">
-  <div class="small">WITH LOVE & BLESSINGS</div>
-  <div class="line"></div>
-  <h1>Kajol ♥ Chetan</h1>
-  <div class="small">ENGAGEMENT CEREMONY</div>
+<main id="invitation">
+  <div class="wrap">
+    <section class="frame">
+      <div class="paper">
+        <div class="ornament">✧ ❖ ✧</div>
+        <div class="eyebrow">A Heartfelt Invitation</div>
+        <h1>Kajol ♥ Chetan</h1>
+        <p>Two hearts, two families, and one beautiful journey begins! ❤️</p>
+        <p>With love in our hearts and happiness all around, we invite you to be a part of our special celebration. Your presence, blessings, and good wishes will make this beautiful day even more memorable.</p>
+        <p>Let's celebrate love, togetherness, and the beginning of a lifetime of happiness!</p>
+        <div class="rule"></div>
+        <div class="event-title">Engagement Ceremony</div>
+        <p>We warmly invite you and your family to join us and bless the couple on this special occasion.</p>
+        <div class="ornament" style="margin:34px 0 0">✧ ❖ ✧</div>
+      </div>
+    </section>
 
-  <p>Two hearts, two families, and one beautiful journey begins! ❤️</p>
+    <section class="details">
+      <div class="detail">
+        <div class="eyebrow">Engagement Day</div>
+        <p>Saturday<br>19 December 2026</p>
+      </div>
+      <div class="detail">
+        <div class="eyebrow">Time</div>
+        <p>10:30 AM</p>
+      </div>
+    </section>
 
-  <p>With love in our hearts and happiness all around, we invite you to be a part of our special celebration. Your presence, blessings, and good wishes will make this beautiful day even more memorable.</p>
+    <section class="frame">
+      <div class="paper venue">
+        <div class="ornament">✧ ❖ ✧</div>
+        <div class="eyebrow">Venue</div>
+        <h2>Triveni Grande</h2>
+        <p>4th Floor, Triveni Grande Bldg,<br>Don Bosco School Road, near DB Chowk West,<br>Chanakya Nagar, Khadakpada,<br>Kalyan, Maharashtra 421301.</p>
+        <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=4th+Floor%2C+Triveni+Grande+Bldg%2C+Don+Bosco+School+Rd%2C+Khadakpada%2C+Kalyan%2C+Maharashtra+421301" target="_blank" rel="noopener">GET DIRECTIONS</a>
+        <div class="ornament" style="margin:36px 0 0">✧ ❖ ✧</div>
+      </div>
+    </section>
 
-  <p>Let's celebrate love, togetherness, and the beginning of a lifetime of happiness!</p>
+    <section class="frame">
+      <div class="paper countdown">
+        <div class="ornament">✧ ❖ ✧</div>
+        <div class="eyebrow">Countdown to Our Special Day</div>
+        <h2>Let the Celebration Begin!</h2>
+        <div class="timer">
+          <div class="timebox"><strong id="days">00</strong><span>DAYS</span></div>
+          <div class="timebox"><strong id="hours">00</strong><span>HOURS</span></div>
+          <div class="timebox"><strong id="minutes">00</strong><span>MINUTES</span></div>
+          <div class="timebox"><strong id="seconds">00</strong><span>SECONDS</span></div>
+        </div>
+        <div class="rule"></div>
+        <p>Your presence and blessings are the most precious gifts to us! ❤️</p>
+        <div class="ornament" style="margin:30px 0 0">✧ ❖ ✧</div>
+      </div>
+    </section>
 
-  <div class="line"></div>
-  <div class="date">SATURDAY</div>
-  <h2>19 DECEMBER 2026</h2>
-  <div class="date">11:30 AM</div>
-
-  <div class="detail">
-   <strong>VENUE</strong>
-   4th Floor, Triveni Grande Bldg,<br>
-   Don Bosco School Rd., near DB Chowk West,<br>
-   Chanakya Nagar, Khadakpada,<br>
-   Kalyan, Maharashtra 421301
+    <section class="frame">
+      <div class="paper love">
+        <div class="ornament">✧ ❖ ✧</div>
+        <div class="eyebrow">With Love</div>
+        <h2>Kajol &amp; Chetan</h2>
+        <p>We look forward to celebrating this beautiful occasion with you and your family.</p>
+        <div class="rule"></div>
+        <p class="closing">Your presence will make our day special</p>
+        <div class="ornament" style="margin:34px 0 0">✧ ❖ ✧</div>
+      </div>
+    </section>
   </div>
+</main>
 
-  <a target="_blank" href="https://www.google.com/maps/search/?api=1&query=4th+Floor%2C+Triveni+Grande+Bldg%2C+Don+Bosco+School+Rd%2C+Khadakpada%2C+Kalyan%2C+Maharashtra+421301">📍 GOOGLE MAPS DIRECTIONS</a>
-
-  <div class="line"></div>
-  <h2>Thank You ❤️</h2>
-  <p>Your presence and blessings will make our day special.</p>
-  <div class="small">KAJOL ♥ CHETAN</div>
- </div>
-
- <button class="music" id="musicBtn">▶ PLAY MUSIC</button>
-</section>
+<audio id="song" src="piya-o-re-piya.mp3" preload="auto" loop></audio>
 
 <script>
-const canvas=document.getElementById("scratch");
-const ctx=canvas.getContext("2d",{willReadFrequently:true});
-const scratchPage=document.getElementById("scratchPage");
-const invitation=document.getElementById("invitation");
-const song=document.getElementById("song");
-const reveal=document.getElementById("reveal");
-const musicBtn=document.getElementById("musicBtn");
-let drawing=false,opened=false;
+(function(){
+  const petals=document.getElementById('petals');
+  for(let i=0;i<22;i++){
+    const p=document.createElement('i');p.className='petal';
+    p.style.left=(Math.random()*100)+'%';
+    p.style.animationDuration=(9+Math.random()*10)+'s';
+    p.style.animationDelay=(-Math.random()*18)+'s';
+    p.style.transform='rotate('+(Math.random()*360)+'deg)';
+    petals.appendChild(p);
+  }
 
-function setup(){
- const r=canvas.getBoundingClientRect();
- if(!r.width||!r.height)return;
- const dpr=window.devicePixelRatio||1;
- canvas.width=r.width*dpr;
- canvas.height=r.height*dpr;
- ctx.setTransform(dpr,0,0,dpr,0,0);
- const g=ctx.createLinearGradient(0,0,r.width,r.height);
- g.addColorStop(0,"#f8e8ba");
- g.addColorStop(.5,"#c69d51");
- g.addColorStop(1,"#f8e8ba");
- ctx.globalCompositeOperation="source-over";
- ctx.fillStyle=g;
- ctx.fillRect(0,0,r.width,r.height);
- ctx.fillStyle="#70432d";
- ctx.textAlign="center";
- ctx.font="bold 22px Georgia";
- ctx.fillText("SCRATCH TO REVEAL",r.width/2,r.height/2);
-}
-function point(e){
- const r=canvas.getBoundingClientRect();
- return {x:e.clientX-r.left,y:e.clientY-r.top};
-}
-function erase(e){
- if(!drawing||opened)return;
- const p=point(e);
- ctx.globalCompositeOperation="destination-out";
- ctx.beginPath();
- ctx.arc(p.x,p.y,25,0,Math.PI*2);
- ctx.fill();
-}
-function checkReveal(){
- const data=ctx.getImageData(0,0,canvas.width,canvas.height).data;
- let clear=0,total=0;
- for(let i=3;i<data.length;i+=32){
-  total++;
-  if(data[i]<80)clear++;
- }
- if(clear/total>.40)openInvitation();
-}
-canvas.addEventListener("pointerdown",e=>{
- if(opened)return;
- drawing=true;
- canvas.setPointerCapture(e.pointerId);
- erase(e);
-});
-canvas.addEventListener("pointermove",e=>{
- if(!drawing)return;
- erase(e);
-});
-canvas.addEventListener("pointerup",()=>{
- drawing=false;
- if(!opened)checkReveal();
-});
-canvas.addEventListener("pointercancel",()=>drawing=false);
+  const canvas=document.getElementById('scratch');
+  const area=document.getElementById('scratchArea');
+  const ctx=canvas.getContext('2d');
+  let drawing=false,revealed=false,played=false;
+  function sizeCanvas(){
+    const r=area.getBoundingClientRect(),dpr=window.devicePixelRatio||1;
+    canvas.width=Math.round(r.width*dpr);canvas.height=Math.round(r.height*dpr);
+    canvas.style.width=r.width+'px';canvas.style.height=r.height+'px';
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.globalCompositeOperation='source-over';
+    ctx.fillStyle='#b9b9b9';ctx.fillRect(0,0,r.width,r.height);
+    ctx.fillStyle='#666';ctx.font='bold 19px Georgia';ctx.textAlign='center';
+    ctx.fillText('SCRATCH HERE',r.width/2,r.height/2+7);
+    ctx.globalCompositeOperation='destination-out';
+  }
+  sizeCanvas();window.addEventListener('resize',sizeCanvas);
+  function point(e){
+    const r=canvas.getBoundingClientRect();
+    const t=e.touches?e.touches[0]:e;
+    return {x:t.clientX-r.left,y:t.clientY-r.top};
+  }
+  function scratch(e){
+    if(!drawing||revealed)return;
+    e.preventDefault();const p=point(e);
+    ctx.beginPath();ctx.arc(p.x,p.y,22,0,Math.PI*2);ctx.fill();
+    if(Math.random()<.07)checkProgress();
+  }
+  function checkProgress(){
+    const data=ctx.getImageData(0,0,canvas.width,canvas.height).data;
+    let clear=0,total=0;
+    for(let i=3;i<data.length;i+=32){total++;if(data[i]<80)clear++;}
+    if(total&&clear/total>.42)reveal();
+  }
+  canvas.addEventListener('pointerdown',e=>{drawing=true;canvas.setPointerCapture(e.pointerId);scratch(e);});
+  canvas.addEventListener('pointermove',scratch);
+  canvas.addEventListener('pointerup',()=>{drawing=false;checkProgress();});
+  canvas.addEventListener('pointercancel',()=>drawing=false);
 
-function playMusic(){
- song.play().then(()=>{
-  musicBtn.textContent="❚❚ PAUSE MUSIC";
- }).catch(()=>{
-  musicBtn.textContent="▶ PLAY MUSIC";
- });
-}
-function openInvitation(){
- if(opened)return;
- opened=true;
- scratchPage.classList.add("hidden");
- invitation.classList.remove("hidden");
- playMusic();
-}
-reveal.addEventListener("click",openInvitation);
-musicBtn.addEventListener("click",()=>{
- if(song.paused)playMusic();
- else{
-  song.pause();
-  musicBtn.textContent="▶ PLAY MUSIC";
- }
-});
-window.addEventListener("load",setup);
-window.addEventListener("resize",()=>{
- if(!opened)setup();
-});
+  function startSong(){
+    if(played)return;played=true;
+    const song=document.getElementById('song');
+    song.volume=.75;
+    const attempt=song.play();
+    if(attempt&&typeof attempt.catch==='function')attempt.catch(()=>{});
+  }
+  function reveal(){
+    if(revealed)return;revealed=true;
+    document.getElementById('intro').style.display='none';
+    document.getElementById('invitation').style.display='block';
+    startSong();updateCountdown();
+    window.scrollTo(0,0);
+  }
+  document.getElementById('revealBtn').addEventListener('click',reveal);
+
+  const target=new Date('2026-12-19T10:30:00+05:30').getTime();
+  function updateCountdown(){
+    let diff=target-Date.now();if(diff<0)diff=0;
+    const day=Math.floor(diff/86400000);
+    const hour=Math.floor((diff%86400000)/3600000);
+    const minute=Math.floor((diff%3600000)/60000);
+    const second=Math.floor((diff%60000)/1000);
+    document.getElementById('days').textContent=String(day).padStart(2,'0');
+    document.getElementById('hours').textContent=String(hour).padStart(2,'0');
+    document.getElementById('minutes').textContent=String(minute).padStart(2,'0');
+    document.getElementById('seconds').textContent=String(second).padStart(2,'0');
+  }
+  updateCountdown();setInterval(updateCountdown,1000);
+})();
 </script>
 </body>
 </html>
